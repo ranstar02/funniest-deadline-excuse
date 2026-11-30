@@ -6,6 +6,12 @@
 
 A single original line: the funniest excuse a human gives for missing a deadline. Entered in make.fun's "The Funniest Deadline Excuse" bounty.
 
+## The line
+
+> My Wi-Fi died, my laptop joined a union, and my cat ate the charger — the deadline never stood a chance.
+
+One line, 104 characters — the whole entry. Nothing is built and nothing runs: the line itself is the joke.
+
 ## Run it
 
 ```sh
